@@ -15,4 +15,4 @@
 1. [Кластер](https://github.com/ElesarW3D/Mathmatic-model-CyberFight/wiki/%D0%9A%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D1%80)<br>
 2. [Фабрика](https://github.com/ElesarW3D/Mathmatic-model-CyberFight/wiki/%D0%A4%D0%B0%D0%B1%D1%80%D0%B8%D0%BA%D0%B0)<br>
 3. [Бластер](https://github.com/ElesarW3D/Mathmatic-model-CyberFight/wiki/%D0%91%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D1%80)<br>
-4. [Усилитель]
+4. [Усилитель](https://github.com/ElesarW3D/Mathmatic-model-CyberFight/wiki/%D0%A3%D1%81%D0%B8%D0%BB%D0%B8%D1%82%D0%B5%D0%BB%D1%8C)
