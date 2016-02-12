@@ -10,9 +10,11 @@
 
 ## Начало
 Игра начинается с поле в 8x8 = 256 клеток. В одной из клеток, выбранной случайным образом, находится ваша [фабрика](https://github.com/ElesarW3D/Mathmatic-model-CyberFight/wiki/%D0%A4%D0%B0%D0%B1%D1%80%D0%B8%D0%BA%D0%B0), а в другой такой же клетке - [фабрика](https://github.com/ElesarW3D/Mathmatic-model-CyberFight/wiki/%D0%A4%D0%B0%D0%B1%D1%80%D0%B8%D0%BA%D0%B0) противника.
-
+## Атака противника
+В игре есть встроенный API, который обладает методом Move. Задачами этого метода являются перемещение байт из одной ячейки в другую. Если они попадают в клетку противника, то происходит [атака](https://github.com/ElesarW3D/Mathmatic-model-CyberFight/wiki/%D0%90%D1%82%D0%B0%D0%BA%D0%B0-%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2%D0%BD%D0%B8%D0%BA%D0%B0) его байт
 ## Ресурсы
 [Ресурсом](https://github.com/ElesarW3D/Mathmatic-model-CyberFight/wiki/%D0%A0%D0%B5%D1%81%D1%83%D1%80%D1%81%D1%8B) называется элемент игры, которым игрок обладает в ограниченном количестве.
+
 ## Типы ячеек
 В каждой игровой ячейке может располагаться информационный объект.<br>
 Все объекты составляют дерево. Корневой узел дерева - [кластер](https://github.com/ElesarW3D/Mathmatic-model-CyberFight/wiki/%D0%9A%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D1%80). Его внутренний узел - [фабрика](https://github.com/ElesarW3D/Mathmatic-model-CyberFight/wiki/%D0%A4%D0%B0%D0%B1%D1%80%D0%B8%D0%BA%D0%B0). Фабрика является родителем следующих объектов:<Br>
